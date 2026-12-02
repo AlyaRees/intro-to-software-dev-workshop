@@ -1,26 +1,33 @@
 interface Item {
-  id: number;
-  label: string;
+  name :string,
+  specialisation : string,
+  experienceLevel: string,
+    teamName: string,
+    project: string,
+    readyForPromotion: string,
+    employementStatus: string
 }
 
 async function init(): Promise<void> {
+  console.log('main.js is running');
+
   const grid = document.querySelector<HTMLElement>('.grid');
-  if (!grid) return;
+  if (!grid) {
+    console.error('No element with class "grid" found');
+    return;
+  }
 
-  try {
-    const response = await fetch('items.json');
-    if (!response.ok) throw new Error(`Status ${response.status}`);
-    const items: Item[] = await response.json();
+  const response = await fetch('employees-data.json');
+  console.log('fetch status:', response.status);
 
-    for (const item of items) {
-      const button = document.createElement('button');
-      button.textContent = item.label;
-      grid.appendChild(button);
-    }
-  } catch (error) {
-    grid.textContent = 'Could not load the data.';
-    console.error(error);
+  const items: Item[] = await response.json();
+  console.log('items loaded:', items);
+
+  for (const item of items) {
+    const button = document.createElement('button');
+    button.textContent = item.specialisation;
+    grid.appendChild(button);
   }
 }
 
-init();
+init().catch(error => console.error('init failed:', error));
