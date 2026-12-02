@@ -1,33 +1,26 @@
+/* Create the shape of the data you are handling
+
 interface Employee {
   name :string,
-  specialisation : string,
-  experienceLevel: string,
-    teamName: string,
-    project: string,
-    readyForPromotion: string,
-    employementStatus: string
+  ...
 }
 
-async function displayData(): Promise<void> {
-  console.log('main.js is running');
+// create your function here
 
-  const grid = document.querySelector<HTMLElement>('.grid');
-  if (!grid) {
-    console.error('No element with class "grid" found');
-    return;
-  }
+the function will display data
 
-  const response = await fetch('employees-data.json');
-  console.log('fetch status:', response.status);
+select the grid element from the HTML document (index.html)
 
-  const employees: Employee[] = await response.json();
-  console.log('items loaded:', employees);
+fetch the data from the json file.
 
-  for (const employee of employees) {
-    const button = document.createElement('button');
-    button.textContent = employee.specialisation;
-    grid.appendChild(button);
-  }
-}
+await the response from the data
 
-displayData().catch(error => console.error('Loading the data failed:', error));
+create a for loop and inside the loop:
+you can create a button element for the HTML document.
+
+Then give the button some text, this can be the data from the json file.
+
+Lastly, append the child button to the grid element.
+
+
+*/
