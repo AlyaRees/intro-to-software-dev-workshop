@@ -1,4 +1,4 @@
-interface Item {
+interface Employee {
   name :string,
   specialisation : string,
   experienceLevel: string,
@@ -8,7 +8,7 @@ interface Item {
     employementStatus: string
 }
 
-async function init(): Promise<void> {
+async function displayData(): Promise<void> {
   console.log('main.js is running');
 
   const grid = document.querySelector<HTMLElement>('.grid');
@@ -20,14 +20,14 @@ async function init(): Promise<void> {
   const response = await fetch('employees-data.json');
   console.log('fetch status:', response.status);
 
-  const items: Item[] = await response.json();
-  console.log('items loaded:', items);
+  const employees: Employee[] = await response.json();
+  console.log('items loaded:', employees);
 
-  for (const item of items) {
+  for (const employee of employees) {
     const button = document.createElement('button');
-    button.textContent = item.specialisation;
+    button.textContent = employee.specialisation;
     grid.appendChild(button);
   }
 }
 
-init().catch(error => console.error('init failed:', error));
+displayData().catch(error => console.error('Loading the data failed:', error));
