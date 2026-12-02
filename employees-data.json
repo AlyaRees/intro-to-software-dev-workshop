@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Amara Okafor",
+    "specialisation": "backend",
+    "experience-level": "senior",
+    "team-name": "Platform",
+    "project": "Atlas",
+    "ready-for-promotion": "yes",
+    "employement-status": "full-time"
+  },
+  {
+    "name": "Liam Chen",
+    "specialisation": "frontend",
+    "experience-level": "mid-level",
+    "team-name": "Customer Experience",
+    "project": "Horizon",
+    "ready-for-promotion": "no",
+    "employement-status": "full-time"
+  },
+  {
+    "name": "Sofia Ramirez",
+    "specialisation": "full-stack",
+    "experience-level": "junior",
+    "team-name": "Growth",
+    "project": "Beacon",
+    "ready-for-promotion": "yes",
+    "employement-status": "full-time"
+  },
+  {
+    "name": "Oliver Hughes",
+    "specialisation": "backend",
+    "experience-level": "mid-level",
+    "team-name": "Payments",
+    "project": "Ledger",
+    "ready-for-promotion": "no",
+    "employement-status": "contract"
+  },
+  {
+    "name": "Priya Nair",
+    "specialisation": "full-stack",
+    "experience-level": "senior",
+    "team-name": "Platform",
+    "project": "Atlas",
+    "ready-for-promotion": "no",
+    "employement-status": "full-time"
+  },
+  {
+    "name": "Tomasz Kowalski",
+    "specialisation": "frontend",
+    "experience-level": "senior",
+    "team-name": "Customer Experience",
+    "project": "Horizon",
+    "ready-for-promotion": "yes",
+    "employement-status": "sick leave"
+  },
+  {
+    "name": "Hannah Brooks",
+    "specialisation": "backend",
+    "experience-level": "junior",
+    "team-name": "Payments",
+    "project": "Ledger",
+    "ready-for-promotion": "no",
+    "employement-status": "full-time"
+  },
+  {
+    "name": "Kwame Mensah",
+    "specialisation": "full-stack",
+    "experience-level": "mid-level",
+    "team-name": "Growth",
+    "project": "Beacon",
+    "ready-for-promotion": "yes",
+    "employement-status": "contract"
+  },
+  {
+    "name": "Isla Fraser",
+    "specialisation": "frontend",
+    "experience-level": "junior",
+    "team-name": "Design Systems",
+    "project": "Palette",
+    "ready-for-promotion": "no",
+    "employement-status": "full-time"
+  },
+  {
+    "name": "Mateo Silva",
+    "specialisation": "backend",
+    "experience-level": "senior",
+    "team-name": "Data Services",
+    "project": "Stream",
+    "ready-for-promotion": "yes",
+    "employement-status": "full-time"
+  }
+]
